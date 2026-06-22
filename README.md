@@ -4,7 +4,7 @@ AI-powered customer profiling with Gemma — built in Google Colab.
 
 ## 🚀 Open in Colab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/customer-intelligence-agent/blob/main/Customer_Intelligence_Agent.ipynb)
+[![Open In Colab](https://www.kaggle.com/code/mightymind/cx-intel-agent/edit)
 
 ## 📋 Features
 
